@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Chaya Tea</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Jost:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Cha·ya</a>
+        <button class="menu-toggle" aria-label="Toggle navigation" id="mobile-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="shop.html" class="active">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html" class="btn btn-primary nav-btn desktop-btn">Your Cart</a>
+        </nav>
+    </header>
+
+    <main class="container page-header" style="padding-bottom: 20px;">
+        <h1 class="page-title">Our Collection</h1>
+    </main>
+
+    <div class="container">
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="green">Green Tea</button>
+            <button class="filter-btn" data-filter="black">Black Tea</button>
+            <button class="filter-btn" data-filter="herbal">Herbal</button>
+            <button class="filter-btn" data-filter="oolong">Oolong</button>
+        </div>
+
+        <div class="product-grid" style="margin-bottom: 6rem;">
+            <!-- Green -->
+            <article class="product-card" data-category="green">
+                <span class="product-tag">Green Tea</span>
+                <div class="product-emoji">🍵</div>
+                <h3>Matcha Reserve</h3>
+                <p>Ceremonial grade green tea from Uji, Japan.</p>
+                <span class="product-price">$35.00</span>
+                <a href="cart.html" class="btn btn-outline">Add to Cart</a>
+            </article>
+            <article class="product-card" data-category="green">
+                <span class="product-tag">Green Tea</span>
+                <div class="product-emoji">🍃</div>
+                <h3>Dragon Well (Longjing)</h3>
+                <p>Pan-roasted flat leaves with a sweet, nutty finish.</p>
+                <span class="product-price">$29.00</span>
+                <a href="cart.html" class="btn btn-outline">Add to Cart</a>
+            </article>
+
+            <!-- Black -->
+            <article class="product-card" data-category="black">
+                <span class="product-tag">Black Tea</span>
+                <div class="product-emoji">☕</div>
+                <h3>Royal Earl Grey</h3>
+                <p>Premium black tea infused with Italian bergamot.</p>
+                <span class="product-price">$22.00</span>
+                <a href="cart.html" class="btn btn-outline">Add to Cart</a>
+            </article>
+            <article class="product-card" data-category="black">
+                <span class="product-tag">Black Tea</span>
+                <div class="product-emoji">🫖</div>
+                <h3>Darjeeling First Flush</h3>
+                <p>The champagne of teas, light and floral.</p>
+                <span class="product-price">$32.00</span>
+                <a href="cart.html" class="btn btn-outline">Add to Cart</a>
+            </article>
+
+            <!-- Herbal -->
+            <article class="product-card" data-category="herbal">
+                <span class="product-tag">Herbal</span>
+                <div class="product-emoji">🌼</div>
+                <h3>Chamomile Calm</h3>
+                <p>Soothing organic chamomile from Egypt.</p>
+                <span class="product-price">$18.00</span>
+                <a href="cart.html" class="btn btn-outline">Add to Cart</a>
+            </article>
+            <article class="product-card" data-category="herbal">
+                <span class="product-tag">Herbal</span>
+                <div class="product-emoji">🌺</div>
+                <h3>Hibiscus Berry</h3>
+                <p>Tart, ruby-red infusion packed with antioxidants.</p>
+                <span class="product-price">$20.00</span>
+                <a href="cart.html" class="btn btn-outline">Add to Cart</a>
+            </article>
+
+            <!-- Oolong -->
+            <article class="product-card" data-category="oolong">
+                <span class="product-tag">Oolong</span>
+                <div class="product-emoji">🌿</div>
+                <h3>Iron Goddess (Tie Guan Yin)</h3>
+                <p>A beautifully complex, floral oolong from Fujian.</p>
+                <span class="product-price">$34.00</span>
+                <a href="cart.html" class="btn btn-outline">Add to Cart</a>
+            </article>
+            <article class="product-card" data-category="oolong">
+                <span class="product-tag">Oolong</span>
+                <div class="product-emoji">🍂</div>
+                <h3>Milk Oolong</h3>
+                <p>Naturally creamy texture and sweet, buttery aroma.</p>
+                <span class="product-price">$30.00</span>
+                <a href="cart.html" class="btn btn-outline">Add to Cart</a>
+            </article>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col brand">
+                <h3>Cha·ya</h3>
+                <p>Curating the world's finest teas since 1998. Elevate your daily ritual with our premium hand-crafted
+                    blends.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">📸</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="Facebook">📘</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="shop.html">Shop All</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Our Teas</h3>
+                <ul class="footer-links">
+                    <li><a href="shop.html">Green Tea</a></li>
+                    <li><a href="shop.html">Black Tea</a></li>
+                    <li><a href="shop.html">Herbal Tea</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li><a href="mailto:hello@chayatea.com">hello@chayatea.com</a></li>
+                    <li><a href="contact.html">Contact Form</a></li>
+                    <li>1-800-CHAYA-TEA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Chaya Tea. All rights reserved. Designed for Premium Comfort.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
